@@ -19,6 +19,10 @@ My coursework and practical exercises for the HSBI Databases course.
 
 We worked together throughout the course, discussing the exercises and helping each other when we got stuck.
 
+## Final project
+
+[RheinWerk Components](https://github.com/Gaber259/rheinwerk-final-project) is the shared team repository for the synthetic aluminium-housing pilot, code, and presentation evidence.
+
 ## Author
 
 Mahmoud Hussein
